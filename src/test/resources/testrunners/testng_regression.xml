@@ -2,10 +2,21 @@
 
 <suite name="Open Cart Test Regression Suite">
 
-    <test name="Test1">
-        <classes>
-            <class name="com.qa.opencart.tests.HomePageTest.java"/>
-        </classes>
-    </test>
+	<listeners>
+		<listener
+			class-name="com.qa.opencart.listeners.ExtentReportListener" />
+	</listeners>
+
+	<test name="Test1">
+		<classes>
+			<class name="com.qa.opencart.tests.HomePageTest.java" />
+		</classes>
+	</test>
+
+	<test name="Test2">
+		<classes>
+			<class name="com.qa.opencart.tests.LoginPageTest.java" />
+		</classes>
+	</test>
 
 </suite>

@@ -12,7 +12,7 @@ public class HomePageTest extends BaseTest {
 	@Test(priority = 0)
 	public void homePageTitleTest() {
 		String homePageTitle = homePage.homePageTitle();
-		Assert.assertEquals(homePageTitle, AppConstants.LOGIN_TITLE_PAGE);
+		Assert.assertEquals(homePageTitle, AppConstants.HOME_TITLE_PAGE);
 	}
 
 	@Test(priority = 1)
